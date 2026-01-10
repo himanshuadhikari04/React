@@ -2,7 +2,7 @@ import React from 'react'
 
 const Section2 = () => {
   return (
-    <div  className='bg-blue-600 h-screen w-full'></div>
+    <div  className='h-screen w-full'></div>
   )
 }
 
